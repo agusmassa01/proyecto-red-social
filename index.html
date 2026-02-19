@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Red Social Simple</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&family=Inconsolata:wght@200..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <h1>Red Social Z</h1>
+    <h2>¿Que está pasando?</h2>
+    <form id="postForm" onsubmit="event.preventDefault(); postData()">
+        <label for="postTitle">Titulo:</label>
+        <input type="text" name="" id="postTitle" required>
+        <label for="postBody">Comentario:</label>
+        <input type="text" name="" id="postBody" required>
+        <button type="submit">Enviar</button>
+    </form>
+    <ul id="postList"></ul>
+    <script src="script.js"></script>
+</body>
+</html>
